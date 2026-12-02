@@ -1,7 +1,7 @@
 {
   "version": 1,
   "digest_date": "2026-12-01",
-  "exported_at": "2026-12-02T00:09:10.271Z",
+  "exported_at": "2026-12-02T23:24:23.460Z",
   "runs": [
     {
       "id": "6e8d31b0-3dfe-461f-8958-c5a8b8122a32",
@@ -51,13 +51,16 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model... Comments URL: https://news.ycombinator.com/item?id=50699609 Points: 302 # Comments: 571",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 72,
+      "tags": [
+        "business",
+        "new-model"
+      ],
+      "why_it_matters": "Dario Amodei's post, linked from CNN coverage of an apparent Anthropic pause on an AI model. It could affect Claude roadmaps and availability, which our delivery depends on.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-02T23:03:10.652Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "5e83a6b1-148d-4ee5-9f92-395e9abda8f6",
@@ -185,13 +188,15 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage. Private vulnerability reporting (PVR) supports this coordination, giving security researchers and maintainers a private place to disclose, discuss, and fix vulnerabilities in public repositories. GitHub introduced the feature in public beta in 2022 and made it generally available in 2023. Since then, PVR adoption has accelerated. More repositories have opened private reporting channels; more researchers are using them; and maintainers are accepting, closing, and remediating more reports. This growth is good for open source security. It also presents an operational challenge: helping maintainers evaluate a rapidly growing volume of reports without allowing important vulnerabilities to go unnoticed. This post examines aggregate PVR trends from the feature’s launch through August 2026, including adoption, report volume, triage, response times, remediation activity, credits, and advisory metadata. It does not analyze private report text or identify individual reporters. Key findings PVR adoption continues to accelerate. As of September 3, 2026, more than 1.90 million currently eligible public repositories have PVR enabled. From January through August 2026, 680,651 repositories enabled PVR—40.2% more than in all of 2025. Report volume reached a new scale. Researchers submitted 85,520 reports from January through August 2026, 8.4 times the full-year 2025 total. Maintainers scaled throughput, although triage share declined. Triage decisions (i.e, accepted and closed decisions) covered 59.9% of January through August 2026 intake, compared with an average of 73.4% across 2024 and 2025. The backlog grew in both size and share. Reports waiting for triage rose from",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 45,
+      "tags": [
+        "security"
+      ],
+      "why_it_matters": "Private vulnerability reports on GitHub grew eightfold and triage is falling behind. Expect slower fixes for the open-source dependencies our client projects rely on.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-02T23:03:10.652Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "4fd67ee3-5671-439a-9df6-bc4889a22139",
@@ -271,13 +276,16 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "How does Canva compete in the AI era? Judging by recent developments, by releasing two new image generation and editing models, running constant user feedback evals on those models, and connecting its range of Canva AI products to AI assistants via MCP. To learn more about Canva’s AI strategy shift, we spoke with Stef Corazza, Canva’s Head of AI Research. To set the context, Canva is a widely used graphics design platform that had 260 million monthly active users at the end of 2025 and is worth roughly $33 billion currently. It’s over 3 times more valuable than Figma, primarily because Canva’s platform has a more mainstream user base. But in the AI era, Canva is under considerable competitive pressure from the frontier labs. Using myself as a humble example: last year I was a paid user of Canva (admittedly just for a short time). But this year, I do much of my graphic design work in Claude Design, and the rest of it in free apps like GIMP and Shottr. I haven’t opened Canva in quite a while. Craft and how it performs on benchmarks To compete in AI, Canva started an in-house research lab last year and has now begun releasing models. Canva Craft, its first release, is an image generation and editing model. View post on X ↗ When Craft was launched last month, DesignArena rated it fourth on its Image leaderboard, behind three OpenAI image models. Since that time, Craft has fallen back into the pack and is now rated 12th — behind two more OpenAI models, three image models from Microsoft, new models from SenseNova and Reve, and a Grok image model from XAI. DesignArena lists the cost of Canva Craft as 3 cents per image, which is cheaper than OpenAI’s leading image models ($0.053) and Microsoft’s top image model, MAI-Image-2.7 ($0.035). So it does well on cost, although OpenAI otherwise dominates this field. Corazza argues that “the variability in the top five or top 10 models now is smaller than the variability in human taste, even for a category.” In terms of where Canva m",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 50,
+      "tags": [
+        "tooling",
+        "business"
+      ],
+      "why_it_matters": "A real-world look at how Canva runs evals on its models and links its products to AI assistants through MCP. Useful patterns for the AI features we build for clients.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-02T23:03:10.652Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "417554ba-5990-4b66-9f7b-308e31a91149",
@@ -311,13 +319,15 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 20,
+      "tags": [
+        "business"
+      ],
+      "why_it_matters": "An OpenAI customer-story marketing piece with little technical substance for our engineers.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-02T23:03:10.652Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "4f76b35d-3d77-403e-b96a-fd4803e9f029",
@@ -397,13 +407,16 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "Socket launches build-aware, function-level reachability for Rust, tracing execution paths through dependencies and generated code to vulnerable functions.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 30,
+      "tags": [
+        "security",
+        "tooling"
+      ],
+      "why_it_matters": "Socket can now check whether vulnerable Rust code is actually reached. Rust is not in our main stack, so the near-term impact is limited.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-02T23:03:10.652Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "b67fb4d6-3279-4acc-895d-5be2c5bde4e8",
@@ -417,13 +430,16 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 72,
+      "tags": [
+        "tooling",
+        "security"
+      ],
+      "why_it_matters": "Agents can now investigate and manage Vercel Firewall from the CLI. This plugs straight into our Claude Code and Codex workflows for Vercel-hosted client apps.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-02T23:03:10.652Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "9cb44e24-5235-4d0b-b44b-4a9ac15725fd",
@@ -482,13 +498,16 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 58,
+      "tags": [
+        "tooling",
+        "framework"
+      ],
+      "why_it_matters": "You can now stream a Vercel Sandbox desktop to the browser. That helps when running and checking computer-use agents and AI features we build on Vercel.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-02T23:03:10.652Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "321a254d-79c4-4e79-823d-f979897a6313",
@@ -547,13 +566,13 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 457 # Comments: 148",
-      "score": null,
+      "score": 30,
       "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "why_it_matters": "A popular HN experiment where Gemini 4 wrote a model's starting weights as code. It's interesting research but has no near-term effect on how we deliver.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-02T23:03:10.652Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "073b4694-7e48-4143-ab4f-22f47c51b7e7",
@@ -587,13 +606,15 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "Update on the wfx-loot GitHub Actions secret stealer: scale, status, GitHub response, and cloud persistence cleanup.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 88,
+      "tags": [
+        "security"
+      ],
+      "why_it_matters": "wfx-loot is an active campaign stealing secrets from GitHub Actions, which we use for CI/CD. Check workflows and rotate secrets on our own and client repos.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-02T23:03:10.652Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "d53697d7-35b7-45bf-b966-61cdbe30443b",
@@ -649,13 +670,15 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "Engineers... who wants to be KING? 👑 Not the kings of AI. We know who they are. I'm talking about the king of agentic engineering, the single best engineer on the planet. 😲 Oh... Btw, Infinite Agentic Engineering Is OFFICIALLY Here... https://agenticengineer.com/infinite-agentic-engineering?y=qZ2tkItN5Us 2026 was the year of trust. 2027 is the year of SCALE. Anyone can sit in a terminal and prompt an agent. The real question: are your agents running for you, without you, right now? 🎥 VIDEO REFERENCES • 2026 Predictions Video: https://www.youtube.com/watch?v=u-SQ0Jsv4mI • 2025 Predictions Video: https://www.youtube.com/watch?v=BcSuuvWvR-c • 2024 Predictions Video: https://www.youtube.com/watch?v=UES89QRc3Sk • Karpathy Tweet (Decade Of Agents): https://x.com/karpathy/status/1979644538185752935 🔥 In this video, I share my 2027 plan: 10 bets (plus one hidden bonus bet) on where I'm putting my time, money, and compute. Every one of these 2027 AI predictions runs through a single lens: what would the king do? Last year I went 9 for 11 (one partial, one flat out wrong), and we score every 2026 bet on screen before making the new ones. Battle test these against your own AI developer roadmap for 2027. 🛠️ The 10 bets for software engineering in 2027: RSI For You: The big three labs hit RSI. More important, you and I hit practical RSI for real work. Design the reward function, build the system, step away. Agent Swarm Attacks: A swarm-led attack takes a large company down. 24/7 cyber defense swarms become the standard. Scale Your Compute: One agent, a tiny software factory, a full swarm. The skill is matching the scale to the task. Agents Watching Agents: You cannot scale what you do not understand. Observability becomes vital for your AI agent workflows. Local AI Compute: An Opus 5.5 level model runs on a single prosumer machine under 25K. Own your intelligence, own your IP. Games Become Benchmarks: The world is not a CSV of coding problems. Private video game evals show you w",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 25,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "An opinion video about scaling agentic engineering, heavy on hype and promotion and light on technical substance.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-02T23:03:10.652Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "327b6659-5100-465f-8b8c-d3887b66c270",
