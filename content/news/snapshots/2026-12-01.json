@@ -1,7 +1,7 @@
 {
   "version": 1,
   "digest_date": "2026-12-01",
-  "exported_at": "2026-12-01T00:05:39.494Z",
+  "exported_at": "2026-12-02T00:09:10.271Z",
   "runs": [
     {
       "id": "6e8d31b0-3dfe-461f-8958-c5a8b8122a32",
@@ -55,7 +55,7 @@
       "tags": [],
       "why_it_matters": null,
       "scoring_status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "scored_at": null,
       "scorer_model": null
     },
@@ -93,13 +93,16 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). This change follows Anthropic’s decision to end access to the model. Claude Opus 4.8 (fast) is no longer available in the Copilot model picker. Model Deprecation date Suggested alternative Claude Opus 4.8 (fast) 2026-11-30 Latest Claude Opus model Please update your workflows and integrations to use a supported model. Under default model enablement, the suggested alternative is automatically enabled for Copilot Enterprise and Copilot Business customers unless an administrator has turned off the global default or explicitly disabled the model. If you’ve turned off the global default, you can enable access to the alternative model through its model policy in Copilot settings. Once enabled, users will see the model in the Copilot Chat model selector in supported GitHub Copilot experiences. No action is required to remove the deprecated model. GitHub Enterprise customers with questions or concerns are encouraged to reach out to their account manager for further assistance. Share your feedback To learn more about the models available in Copilot, see our documentation on models and get started with Copilot today. Join the GitHub Community to share your feedback. The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 70,
+      "tags": [
+        "new-model",
+        "business"
+      ],
+      "why_it_matters": "Claude Opus 4.8 (fast) has been removed from GitHub Copilot after Anthropic ended access. Teams and clients relying on it need to move to the latest Opus model.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-01T23:08:10.461Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "e60307f6-9c6d-421a-8cbf-5d67b665b659",
@@ -113,13 +116,16 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid disruption. Redirect URIs with fragments aren’t part of the OAuth 2.0 specification (RFC 6749 section 3.1.2.3 compliance) and introduce a security risk, since a fragment can be used to intercept an authorization code or token during a redirect. If your GitHub App or OAuth app registers a callback URL containing a # fragment, you’re affected by these changes. After the enforcement of the deprecation, developers will no longer be able to register or use a redirect URI that contains a URL fragment. In the meantime, you’ll see a warning in your app’s settings, and users signing in through your app will see a caution message. These changes apply to github.com across the Free, Team, and Enterprise Cloud plans and are not applicable to GitHub Enterprise Server. Learn more about user authorization callback URLs in GitHub Apps and OAuth apps. The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 72,
+      "tags": [
+        "security",
+        "framework"
+      ],
+      "why_it_matters": "GitHub will reject OAuth redirect URIs that contain fragments from February 2027. Client apps using GitHub OAuth, including Supabase GitHub auth setups, should audit their callback URLs.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-01T23:08:10.461Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "b5fc636f-fe92-4134-8fe3-d69bdc714703",
@@ -183,7 +189,7 @@
       "tags": [],
       "why_it_matters": null,
       "scoring_status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "scored_at": null,
       "scorer_model": null
     },
@@ -199,13 +205,15 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "What's changed Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code: spend_limit_reached to the 429 for a user's reached spend limit Added CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1 to stop a slow PowerShell parser before its retry starts, so the two don't run together Added a notice when a held message from another session expires unanswered Self-hosted runner: Added a one-time notice to a subagent resumed by a new Claude Code process, on any runner, that earlier unpushed file changes may be gone Added a Runs list to claude plugin validate for the commands and servers that a plugin's or marketplace's own files name Added a Built-in tab to /plugin that lists built-in plugins by group with plain names, and shows the ones your organization's settings lock on or off Added the ability for any mod to send its own records to your OpenTelemetry collector, as claude_code.plugin_event Added the names a mod registers to claude plugin validate --json, with a mark on calls that may register other names Added consent to $.prompt.submit and next.origin.isByPerson for mods: a prompt sent in answer to your press, typed command or answer counts as a turn you started Added wait: false to $.prompt.submit for mods: the prompt enters the running turn at its next step instead of waiting for the turn to end Added CommandRow so mods can draw a command's slash menu label Added session.end for mods when Claude Code restarts itself (as on /tui) and, with the new reason unload, when the mod's plugin is turned off or uninstalled Added lasts: \"transcript\" to $.state.set, so a mod's value comes back on resume and fork, follows a rewind and survives compaction Added drawing for the rows a mod names: the terminal raises ui.render at the row's name and shows one dim line of its text where no mod",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 88,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "This Claude Code release adds REVIEW.md support to /code-review, lets Claude stop individual workflow agents and adds spend-limit error codes. These directly affect First Mate's gated review and parallel-agent workflows.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-01T23:08:10.461Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "39e21d99-a047-4d35-96f9-748919d73ffb",
@@ -219,13 +227,15 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "Release 0.174.0-alpha.10",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 40,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "A new Codex CLI alpha build, with no release notes in the excerpt. Engineers who use Codex CLI daily should watch for what changed.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-01T23:08:10.461Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "4367b362-aa37-49dd-a2d6-5879529abc53",
@@ -239,13 +249,15 @@
       "first_seen_at": "2026-11-30T23:20:28.192Z",
       "digest_date": "2026-12-01",
       "excerpt": "On the surface of it, Leopold Aschenbrenner’s Situational Awareness LP (“SALP”) has done very well - five months after Situational Awareness: The Decade Ahead, it launched on Nov. 1, 2024 with just over $100M, and ended Nov 2026 with >$10B. In between, they ran up to over $45B and had a very public blowup this year. SALP is now focusing on 2027 and beyond. The core bet is RSI: that better models help labs build the next generation faster. Agents can already write far more research code than labs have compute to test. SALP thinks that scarcity favors frontier labs, memory suppliers, and companies with powered GPUs they can rent at spot prices. SALP launched on Nov. 1, 2024, five months after Aschenbrenner’s June essay Situational Awareness: The Decade Ahead. What Aschenbrenner got right 2024-2026\":The buildout. He wrote in June 2024 that “many trillions of dollars will go into GPU, datacenter, and power buildout”. Alphabet alone spent $51.4B in Q3 2026, almost what it spent in all of 2024, and kept its full-year guidance at $195–205B. Agents. The same essay predicted a move “from chatbots to agents”. By May 2025, Anthropic had made Claude Code generally available, and OpenAI had released the Codex research preview. Both could work in a repo and run tests. AI helping build AI. Aschenbrenner expected “intense feedback loops” from automating AI research. METR’s independent assessment estimated that by October 2026 Anthropic was improving on well-specified tasks roughly twice as fast as it had between March 2024 and October 2025. METR put a wide range around that estimate. What SALP sees for 2027:Faster research leaves the revenue question open. Models already help labs generate training data and write evals, and all that extra code still needs GPU time to become experiments. Ben Golub’s review found that the letter’s 2027 curve for full R&D automation extrapolates from easier tasks. One path to the $1T lab revenue run rate asks 50,000 people to spend $20M each a year. T",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 25,
+      "tags": [
+        "business"
+      ],
+      "why_it_matters": "Market commentary on an AI hedge fund and its recursive self-improvement thesis. It has little direct engineering impact for First Mate.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-01T23:08:10.461Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "e89d008a-ef9a-45a8-a21c-cc5c32b8363a",
@@ -263,7 +275,7 @@
       "tags": [],
       "why_it_matters": null,
       "scoring_status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "scored_at": null,
       "scorer_model": null
     },
@@ -303,7 +315,7 @@
       "tags": [],
       "why_it_matters": null,
       "scoring_status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "scored_at": null,
       "scorer_model": null
     },
@@ -389,7 +401,7 @@
       "tags": [],
       "why_it_matters": null,
       "scoring_status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "scored_at": null,
       "scorer_model": null
     },
@@ -409,7 +421,7 @@
       "tags": [],
       "why_it_matters": null,
       "scoring_status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "scored_at": null,
       "scorer_model": null
     },
@@ -474,7 +486,7 @@
       "tags": [],
       "why_it_matters": null,
       "scoring_status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "scored_at": null,
       "scorer_model": null
     },
@@ -539,7 +551,7 @@
       "tags": [],
       "why_it_matters": null,
       "scoring_status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "scored_at": null,
       "scorer_model": null
     },
@@ -579,7 +591,7 @@
       "tags": [],
       "why_it_matters": null,
       "scoring_status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "scored_at": null,
       "scorer_model": null
     },
@@ -641,7 +653,7 @@
       "tags": [],
       "why_it_matters": null,
       "scoring_status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "scored_at": null,
       "scorer_model": null
     },
