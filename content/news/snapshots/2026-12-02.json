@@ -1,7 +1,7 @@
 {
   "version": 1,
   "digest_date": "2026-12-02",
-  "exported_at": "2026-12-02T23:24:23.460Z",
+  "exported_at": "2026-12-04T00:08:21.030Z",
   "runs": [
     {
       "id": "74dfd6d5-6326-445c-b3f3-b71553999994",
@@ -231,8 +231,8 @@
       "score": null,
       "tags": [],
       "why_it_matters": null,
-      "scoring_status": "pending",
-      "attempts": 2,
+      "scoring_status": "failed",
+      "attempts": 3,
       "scored_at": null,
       "scorer_model": null
     },
@@ -295,8 +295,8 @@
       "score": null,
       "tags": [],
       "why_it_matters": null,
-      "scoring_status": "pending",
-      "attempts": 2,
+      "scoring_status": "failed",
+      "attempts": 3,
       "scored_at": null,
       "scorer_model": null
     },
@@ -315,8 +315,8 @@
       "score": null,
       "tags": [],
       "why_it_matters": null,
-      "scoring_status": "pending",
-      "attempts": 2,
+      "scoring_status": "failed",
+      "attempts": 3,
       "scored_at": null,
       "scorer_model": null
     },
@@ -335,8 +335,8 @@
       "score": null,
       "tags": [],
       "why_it_matters": null,
-      "scoring_status": "pending",
-      "attempts": 2,
+      "scoring_status": "failed",
+      "attempts": 3,
       "scored_at": null,
       "scorer_model": null
     },
@@ -355,8 +355,8 @@
       "score": null,
       "tags": [],
       "why_it_matters": null,
-      "scoring_status": "pending",
-      "attempts": 2,
+      "scoring_status": "failed",
+      "attempts": 3,
       "scored_at": null,
       "scorer_model": null
     },
@@ -486,8 +486,8 @@
       "score": null,
       "tags": [],
       "why_it_matters": null,
-      "scoring_status": "pending",
-      "attempts": 2,
+      "scoring_status": "failed",
+      "attempts": 3,
       "scored_at": null,
       "scorer_model": null
     },
@@ -550,8 +550,8 @@
       "score": null,
       "tags": [],
       "why_it_matters": null,
-      "scoring_status": "pending",
-      "attempts": 2,
+      "scoring_status": "failed",
+      "attempts": 3,
       "scored_at": null,
       "scorer_model": null
     },
@@ -638,8 +638,8 @@
       "score": null,
       "tags": [],
       "why_it_matters": null,
-      "scoring_status": "pending",
-      "attempts": 2,
+      "scoring_status": "failed",
+      "attempts": 3,
       "scored_at": null,
       "scorer_model": null
     },
@@ -771,8 +771,8 @@
       "score": null,
       "tags": [],
       "why_it_matters": null,
-      "scoring_status": "pending",
-      "attempts": 2,
+      "scoring_status": "failed",
+      "attempts": 3,
       "scored_at": null,
       "scorer_model": null
     },
@@ -835,8 +835,8 @@
       "score": null,
       "tags": [],
       "why_it_matters": null,
-      "scoring_status": "pending",
-      "attempts": 2,
+      "scoring_status": "failed",
+      "attempts": 3,
       "scored_at": null,
       "scorer_model": null
     },

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "digest_date": "2026-12-03",
-  "exported_at": "2026-12-02T23:24:23.460Z",
+  "exported_at": "2026-12-04T00:08:21.030Z",
   "runs": [
     {
       "id": "8f65f94a-5dd1-471b-a51a-b41b80def751",
@@ -579,13 +579,15 @@
       "first_seen_at": "2026-12-02T23:03:10.652Z",
       "digest_date": "2026-12-03",
       "excerpt": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature, e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez: Tags: datasette",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 18,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "An alpha release of Datasette with CSV imports and foreign-key row views. It's a niche data tool outside our stack, and this item repeats the advent video post.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-03T23:04:52.151Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "3eb0b444-9442-497e-9e0b-e16237067d07",
@@ -599,13 +601,15 @@
       "first_seen_at": "2026-12-02T23:03:10.652Z",
       "digest_date": "2026-12-03",
       "excerpt": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. Tags: csv, youtube, datasette, inaturalist",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 22,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "A video demo of large CSV imports in Datasette. Datasette is a useful SQLite exploration tool, but it isn't part of our stack and is unlikely to affect client work.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-03T23:04:52.151Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "47b32faa-db9e-4fec-8849-367d21e8d05f",
@@ -642,13 +646,16 @@
       "first_seen_at": "2026-12-02T23:03:10.652Z",
       "digest_date": "2026-12-03",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 78,
+      "tags": [
+        "tooling",
+        "security"
+      ],
+      "why_it_matters": "Vercel MCP now works with Claude Enterprise-managed auth, so Claude agents can reach Vercel deployments through centrally managed sign-in. This connects directly to our daily Claude and Vercel workflow and to access control on client accounts.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-03T23:04:52.151Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "ed64ff4b-85ef-42bf-81b7-c061765f52da",
@@ -662,13 +669,15 @@
       "first_seen_at": "2026-12-02T23:03:10.652Z",
       "digest_date": "2026-12-03",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 35,
+      "tags": [
+        "new-model"
+      ],
+      "why_it_matters": "Fish Audio's text-to-speech and transcription models are now free on Vercel AI Gateway. That could help with voice features or quick prototypes in client MVPs, but it's a niche use.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-03T23:04:52.151Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "0c9d490d-adff-477e-bd6c-66ef10159a88",
@@ -682,13 +691,15 @@
       "first_seen_at": "2026-12-02T23:03:10.652Z",
       "digest_date": "2026-12-03",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 38,
+      "tags": [
+        "new-model"
+      ],
+      "why_it_matters": "GLM 5.4, an open-weight coding-capable model from Zhipu, is now on Vercel AI Gateway. It could be a lower-cost option to evaluate for client LLM features.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-03T23:04:52.151Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "e590bf61-7045-48ba-9a25-d01513c0ce46",
@@ -702,13 +713,15 @@
       "first_seen_at": "2026-12-02T23:03:10.652Z",
       "digest_date": "2026-12-03",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 30,
+      "tags": [
+        "new-model"
+      ],
+      "why_it_matters": "Vercel AI Gateway adds another model, SubQ Savant 1.4. It's a lesser-known model and no details were given, so it only matters if a client is already using AI Gateway.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-03T23:04:52.151Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "26992965-53a9-433b-a8c4-205457ff9f4b",
