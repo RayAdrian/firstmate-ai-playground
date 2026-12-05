@@ -1,7 +1,7 @@
 {
   "version": 1,
   "digest_date": "2026-12-05",
-  "exported_at": "2026-12-04T23:18:20.181Z",
+  "exported_at": "2026-12-05T23:01:19.502Z",
   "runs": [
     {
       "id": "409fdf63-e21c-4430-91f9-3706f26bd232",
@@ -53,13 +53,16 @@
       "first_seen_at": "2026-12-04T23:01:40.758Z",
       "digest_date": "2026-12-05",
       "excerpt": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. They're available to Copilot Pro, Pro+, Max, Business, and Enterprise plans, and add to the AI credits a review uses. 🛡️ Dependency vulnerabilities When a pull request adds or updates a package, Copilot checks it against advisories GitHub has reviewed in the GitHub Advisory Database. Each comment names the advisories, their severity, and the first patched version when one exists. Low-severity advisories aren't reported. 📜 License compliance Copilot checks the license of each added or updated package against a built-in set of commonly allowed open source licenses, and comments when a license is outside that set. Packages without license information aren't flagged. This scan doesn't use your enterprise's license policy. To enforce one, use open source license compliance. On branches where a ruleset requires its results before merging, this scan doesn't run. ⚙️ Turn on the scans Both scans are off by default. In your organization or repository Settings, click Copilot, then Code review, and turn on Dependency vulnerabilities, License compliance, or both. A repository's setting overrides its organization's default. To get started, see Configuring dependency scans. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 62,
+      "tags": [
+        "tooling",
+        "security"
+      ],
+      "why_it_matters": "Copilot code review can now flag vulnerable or badly licensed dependencies in the pull request that adds them. This is useful supply-chain protection for client repos on GitHub, though it is in preview and uses AI credits.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-05T23:00:06.381Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "52a8ea53-0e89-42ba-86b9-e951356d6472",
@@ -516,13 +519,15 @@
       "first_seen_at": "2026-12-04T23:01:40.758Z",
       "digest_date": "2026-12-05",
       "excerpt": "It’s been a bit over a month since PHP2Shell and Black October when we first warned of a “at least a year of finding such critical vulnerabilities”; and while recent headlines like rumors of P=NP solutions and CIRG were more theoretical, this is extremely real and urgent on a level unlike we have ever seen: View post on X ↗ The NSA just told owners and vendors of US national security systems to accelerate their move to post-quantum (PQ) cryptography “immediately.” It cited discoveries that frontier AI labs disclosed privately about cryptography in use today. The warning landed right after Anthropic’s CIRG lattice cryptography paper from yesterday, but Cloudflare CEO Matthew Prince said they are unrelated. Still, the rumors that frontier labs have made a cryptography breakthrough now have been confirmed to be correct, though perhaps slightly overextrapolated. This is the best rumor timeline: And of course recent advancements from Navier Stokes to Riemann have given signs that AI is increasingly superhuman at previously unsolved math problems. Prince floated “post-AI” as a better name for the migration. Cloudflare, Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and Oracle jointly backed faster adoption of NIST’s post-quantum standards. A separate statement from the NSA, CISA and the White House puts the current risk short of an “immediate and widespread threat”, but are on the trajectory to: Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind. The affected algorithms remain unspecified — most believe that this doesn’t lean to a full RSA/ECDSA breakage. The",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 78,
+      "tags": [
+        "security"
+      ],
+      "why_it_matters": "The NSA is urging an immediate move to post-quantum cryptography after frontier labs privately disclosed weaknesses in current crypto. Fractional CTOs should begin crypto-agility planning for clients, especially fintech.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-05T23:00:06.381Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "907fb94a-df89-43d1-b4b3-de1f21f977cb",
@@ -602,13 +607,13 @@
       "first_seen_at": "2026-12-04T23:01:40.758Z",
       "digest_date": "2026-12-05",
       "excerpt": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software for drug discovery. If you can watch, see the episode on YouTube: https://youtu.be/lOqm7UGEbwo • The oracle test for a virtual cell: what would a perfect prediction let you do? • Why the scientific method might be easier for LLMs to learn than biology • SwabSeq: how Octant and UCLA turned sequencing into a COVID testing platform • Octant’s internal app store for lab instruments • What Sri means by 500 design cycles, and why choosing what to measure next is still hard • How OpenADMET uses blinded data to evaluate drug discovery models Octant: https://www.octant.bio/ OpenADMET: https://www.openadmet.org/blindchallenges/",
-      "score": null,
+      "score": 15,
       "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "why_it_matters": "A podcast on LLMs and the scientific method in drug discovery. Interesting research, but it has no near-term impact on our engineering work.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-05T23:00:06.381Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "8b24cbfd-57c8-4a43-80b7-b46d5beeb65a",
@@ -644,13 +649,15 @@
       "first_seen_at": "2026-12-04T23:01:40.758Z",
       "digest_date": "2026-12-05",
       "excerpt": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (added in Datasette 1.0a47), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data. Tags: youtube, datasette",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 22,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "A Datasette tutorial on creating tables and relationships. It's a niche SQLite tool outside our Postgres and Supabase stack, so it has little bearing on client delivery.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-05T23:00:06.381Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "c262e160-1f4e-42e0-b3ca-3adf114a5740",
@@ -664,13 +671,15 @@
       "first_seen_at": "2026-12-04T23:01:40.758Z",
       "digest_date": "2026-12-05",
       "excerpt": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url, including in Datasette Lite. #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one. I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone. Tags: datasette, graphql",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 15,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "An alpha release of a Datasette GraphQL plugin. It's a niche tool with almost no overlap with our stack or client work.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-05T23:00:06.381Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "32ddac92-834c-4f0f-bc0d-796eaee9c502",
@@ -794,13 +803,16 @@
       "first_seen_at": "2026-12-04T23:01:40.758Z",
       "digest_date": "2026-12-05",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 52,
+      "tags": [
+        "new-model",
+        "tooling"
+      ],
+      "why_it_matters": "Qwen4-35B-A3B is now on Vercel AI Gateway. That gives Vercel-hosted clients a cheap open-weight model option, but it isn't a frontier coding model.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-05T23:00:06.381Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "8d22c0cb-b128-4f18-9a14-e310250092cf",
