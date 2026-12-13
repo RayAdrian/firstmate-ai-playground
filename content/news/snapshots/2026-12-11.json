@@ -1,7 +1,7 @@
 {
   "version": 1,
   "digest_date": "2026-12-11",
-  "exported_at": "2026-12-12T23:06:11.894Z",
+  "exported_at": "2026-12-13T23:02:57.435Z",
   "runs": [
     {
       "id": "ddb1dd91-ffc2-4029-a923-269fa6e5e097",
@@ -835,7 +835,7 @@
       "tags": [],
       "why_it_matters": null,
       "scoring_status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "scored_at": null,
       "scorer_model": null
     },
@@ -895,7 +895,7 @@
       "tags": [],
       "why_it_matters": null,
       "scoring_status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "scored_at": null,
       "scorer_model": null
     },
