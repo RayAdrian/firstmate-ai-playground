@@ -1,7 +1,7 @@
 {
   "version": 1,
   "digest_date": "2026-12-11",
-  "exported_at": "2026-12-13T23:02:57.435Z",
+  "exported_at": "2026-12-14T23:02:30.917Z",
   "runs": [
     {
       "id": "ddb1dd91-ffc2-4029-a923-269fa6e5e097",
@@ -831,13 +831,15 @@
       "first_seen_at": "2026-12-10T23:00:06.820Z",
       "digest_date": "2026-12-11",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 42,
+      "tags": [
+        "framework"
+      ],
+      "why_it_matters": "Vercel Speed Insights now leaves bot traffic out of its data, so Core Web Vitals for client apps on Vercel will be more accurate. It's a small but useful change to a platform we deploy on every day.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "5bc54afc-6e6b-4cfd-9dc4-af860fbad11b",
@@ -891,13 +893,17 @@
       "first_seen_at": "2026-12-10T23:00:06.820Z",
       "digest_date": "2026-12-11",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 66,
+      "tags": [
+        "tooling",
+        "framework",
+        "security"
+      ],
+      "why_it_matters": "Vercel Sandbox can now use managed AI Gateway credentials, so agent code running in a sandbox can call models without us handling raw API keys. That helps both secure agent setups and LLM features in client products.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "a82fefc3-526d-4dd9-87c1-b550b56bfdd5",

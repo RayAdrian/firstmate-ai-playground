@@ -1,7 +1,7 @@
 {
   "version": 1,
   "digest_date": "2026-12-12",
-  "exported_at": "2026-12-13T23:02:57.435Z",
+  "exported_at": "2026-12-14T23:02:30.917Z",
   "runs": [
     {
       "id": "20c593a4-66b1-470b-903e-92caa5ec8e48",
@@ -31,13 +31,13 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "score": null,
+      "score": 8,
       "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "why_it_matters": "DeepMind research on power grid congestion relief; no near-term impact on First Mate's software delivery or stack.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "c8beca85-a8d4-4762-b6d5-a324b139ffe9",
@@ -54,8 +54,8 @@
       "score": null,
       "tags": [],
       "why_it_matters": null,
-      "scoring_status": "pending",
-      "attempts": 2,
+      "scoring_status": "failed",
+      "attempts": 3,
       "scored_at": null,
       "scorer_model": null
     },
@@ -71,13 +71,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 35,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Codex CLI backport patch 0.176.1 on an older line. No listed changes, so impact is likely minimal for engineers on the latest version.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "5e78bfe5-c691-4551-b976-001bbe1f16e5",
@@ -91,13 +93,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 45,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Codex CLI patch release 0.177.1, a tool our engineers use daily. The changelog gives no details, so it is likely only minor fixes.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "5d143f7b-88f2-4e5a-889c-818e74a58a39",
@@ -111,13 +115,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Release 0.177.2",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 45,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "An earlier Codex CLI patch (0.177.2) with no release notes. 0.177.3 replaces it, so update straight to that.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "40f1f241-8166-4d68-b46b-7efb003dd369",
@@ -131,13 +137,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Release 0.177.3",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 50,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "A Codex CLI patch release (0.177.3) that our engineers use daily. No release notes were given, so it's probably small fixes, but worth updating.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "cfefb896-f9d3-406d-a42e-2e893d21b63b",
@@ -151,13 +159,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Release 0.178.0-alpha.3",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 25,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Codex CLI 0.178.0 alpha pre-release with no notes. It hints at an upcoming release but is not production relevant yet.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "4d7b3685-cbc6-4457-bbb0-329e591b8b62",
@@ -171,13 +181,16 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 55,
+      "tags": [
+        "security",
+        "new-model"
+      ],
+      "why_it_matters": "Real-world evidence of GPT-6 Cyber finding 146 Firefox bugs with human review of fixes; relevant to AI-assisted security auditing we could offer clients.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "fdf72862-7d1b-4b0c-8a1f-a04162f8ad8c",
@@ -191,13 +204,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 95,
+      "tags": [
+        "new-model"
+      ],
+      "why_it_matters": "OpenAI released GPT-6.3 Astra, its new flagship model. It likely affects Codex, model choice in client AI features, and API pricing, so it's a top priority to evaluate.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "0eaa4072-3b0e-4c1c-ac2e-5c6fc23806e6",
@@ -211,13 +226,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file. Having constructed that file, you can apply those migrations to a database like this: sqlite-utils migrate creatures.db Tags: sqlite-utils, schema-migrations, sqlite",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 28,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "sqlite-utils 4.3 adds CLI-recorded migrations. Useful for Python ML prototyping on SQLite, but marginal for our Postgres-centric client work.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "5e0b4938-7bd3-4822-930e-e9e0bee093c0",
@@ -231,13 +248,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation. Tags: schema-migrations, sqlite, sqlite-utils",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 25,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Video walkthrough of sqlite-utils migrations; a tidy pattern but SQLite is outside our Postgres and Supabase stack.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "54713dba-c489-4ff6-a10d-e1a7e2086f95",
@@ -251,13 +270,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson. According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more. Tags: json, python, security",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 88,
+      "tags": [
+        "security"
+      ],
+      "why_it_matters": "Unpatched critical flaws in orjson, a hugely popular Python JSON library likely in our ML services and their dependencies. Audit projects now and remove it or switch to the meteorjson fork.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "245c3c71-cb76-494d-9594-b03ab81c2aa9",
@@ -271,13 +292,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Socket CTO Ahmad Nassri joins The Changelog to discuss AI-driven development, package registry security, and the evolution of software supply chain attacks.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 45,
+      "tags": [
+        "security"
+      ],
+      "why_it_matters": "Socket CTO discusses supply chain attacks and package registry security with AI agents, relevant context for agent-driven dependency installs.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "40df6975-c7d2-4204-8a96-ba4be2af02cd",
@@ -291,13 +314,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "We redesigned Flutter, Swift, and Python, took ownership of the Kotlin SDK and the Terraform provider, and built an official Go SDK.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 62,
+      "tags": [
+        "framework"
+      ],
+      "why_it_matters": "Supabase now ships official SDKs for Python, Go, Swift, Flutter, Kotlin and Terraform. The redesigned Python SDK affects our ML work, and redesigns may bring API changes.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "32887d20-aa7d-4dde-80e5-386b56a2f0e8",
@@ -311,13 +336,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Store Broadcast messages and replay them to clients that join later or reconnect.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 68,
+      "tags": [
+        "framework"
+      ],
+      "why_it_matters": "Supabase Realtime can now store Broadcast messages and replay them to late joiners or reconnecting clients, simplifying realtime features in our core stack.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "33f04d07-ecf8-4460-a32b-9edd9201bf50",
@@ -331,13 +358,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 35,
+      "tags": [
+        "framework"
+      ],
+      "why_it_matters": "Vercel now supports GitHub SHA-256 repositories, a niche compatibility update that rarely affects typical client repos.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "fe600b1e-59a4-46b4-8994-50d8efe082e8",
@@ -351,13 +380,16 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 72,
+      "tags": [
+        "new-model",
+        "tooling"
+      ],
+      "why_it_matters": "GPT-6.3 Astra is now usable via Vercel AI Gateway, giving our Vercel-hosted AI features quick access to the new OpenAI model without extra setup.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "2a9b9e4b-ecd7-4369-b85e-9f7232568b45",
@@ -371,13 +403,16 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 45,
+      "tags": [
+        "tooling",
+        "framework"
+      ],
+      "why_it_matters": "Vercel Connect connectors gain an approval request flow, a governance change for teams managing integrations on Vercel projects we ship for clients.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "a9bd9cd2-1776-4b31-838a-c79e873603e3",
@@ -391,13 +426,16 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 82,
+      "tags": [
+        "security",
+        "framework"
+      ],
+      "why_it_matters": "Vercel will require 2FA on every account by January 20, 2027. Engineers and client accounts on Vercel must enable it before the deadline or lose access.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "32b038ba-e8e2-4f02-9f7d-7c0db8df5cf1",
@@ -411,13 +449,13 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": null,
-      "score": null,
+      "score": 35,
       "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "why_it_matters": "Anthropic updated its alignment and AI R&D risk assessments. It's useful background for CTOs advising clients on AI risk, but it has little direct effect on day-to-day engineering.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "36439f01-9ef4-441f-81c5-aa1ba3661afb",
@@ -431,13 +469,16 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "ecure Registry now supports the Terraform Registry. Protect your infrastructure from compromised providers and modules with cooldown and block list controls.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 40,
+      "tags": [
+        "security",
+        "tooling"
+      ],
+      "why_it_matters": "Supply-chain controls for Terraform providers and modules, with cooldown and block lists. Relevant if clients use Terraform, though it is a vendor feature announcement.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "ef9628e9-71bc-4063-aa59-777292bf9ff6",
@@ -451,13 +492,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Macroscope Murmur lets you run dozens of agents in parallel without babysitting them: https://macroscope.com/?utm_source=fireship#murmur A rogue branch pushed by HashiCorp's own bot leaked secrets from Vault and 11 other repos in minutes, and six days later HCP Terraform is still offline with no word on when it's coming back... Let's dive in. Want more Fireship? 🗞️ Newsletter: https://bytes.dev 🧠 Courses: https://fireship.dev",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 80,
+      "tags": [
+        "security"
+      ],
+      "why_it_matters": "A HashiCorp bot pushed a branch that leaked secrets from Vault and 11 other repos, and HCP Terraform has been down for six days. It's a real supply-chain and secrets incident that should prompt us to check our own bot permissions and secret handling.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "5135cb6b-f027-4d8a-8953-781ddec45346",
@@ -471,13 +514,13 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Jack Clark. Join us for orientation and listen for yourself. What do you want to ask us? Send your questions to podcast@anthropic.com. https://www.anthropic.com/podcast/welcome-to-anthropic",
-      "score": null,
+      "score": 10,
       "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "why_it_matters": "Anthropic culture and onboarding talk; company background with no engineering or product impact for First Mate.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "06432612-76d3-43fc-9d7f-450bf1efefe3",
@@ -491,13 +534,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Get started with Claude Code on the Max plan: https://clau.de/ColeMedin I built my second brain on Claude Code back in February, and it saves me 25 to 30 hours every single week (seriously). I've shared a lot of ideas for building one, but I've never shown you exactly how mine works until now. So this is the full tour of the memory, connections, skills and routines behind it, plus a brand new piece built live that keeps running even when my computer is off! This video is sponsored by Anthropic! #ad @claudeai @claude ~~~~~~~~~~~~~~~~~~~~~~~~~~ - The full AI Software Factory bootcamp is available in Dynamous: https://dynamous.ai/ai-software-factory-bootcamp - Build your own (give this link to Claude Code): the second brain skill, plus my second brain demo from this video to try: https://github.com/coleam00/claude-code-second-brain - The original LLM wiki gist (the structure my memory system is built on): https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f - All of my other Claude Code skills: https://github.com/coleam00/skills ~~~~~~~~~~~~~~~~~~~~~~~~~~ 0:00 My Entire Second Brain on Claude Code 1:01 A Clone of My Real Second Brain 1:18 The Whole System at a Glance 2:25 The Four Cs 3:04 Context: The LLM Wiki 5:52 Context: The Core Memory Files 7:44 Daily Logs Keep Memory Current 8:34 Current State and Log 9:40 Connections 11:20 Capabilities: Skills 13:16 Cadence 13:56 Live Build: A Weekly Review Skill 14:58 Plan Mode with Opus 5.5 15:44 Running Parallel Sessions 16:01 The Finished Weekly Review 16:34 Turning It Into a Routine 17:22 Final Thoughts ~~~~~~~~~~~~~~~~~~~~~~~~~~ Join me as I push the limits of what is possible with AI. I'll be uploading videos weekly - at least every Wednesday at 7:00 PM CDT!",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 52,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "A walkthrough of a Claude Code 'second brain' setup with memory, skills and routines, including one that keeps running when the computer is off. Useful agent workflow patterns, though the video is sponsored and somewhat promotional.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "a19724bc-3e7a-410c-af9e-529ab91ed4a1",
@@ -511,13 +556,13 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/what-could-ai-help-us-discover",
-      "score": null,
+      "score": 15,
       "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "why_it_matters": "Anthropic podcast on AI-accelerated science; interesting context but no technical substance for building client products.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "db0ffbc7-8957-411f-b81f-3a52091888d7",
@@ -531,13 +576,15 @@
       "first_seen_at": "2026-12-11T23:00:06.512Z",
       "digest_date": "2026-12-12",
       "excerpt": "GPT 6.3.is actually insane, my god, they should have just called this GPT-7 instead. And I can't believe I'm saying it but OpenAI is back. Thanks to WorkOS for sponsoring! Check them out here: https://soydev.link/workos Check out my chaotic creations (like slopwater aka moonfall aka fishslop) at https://games.tslop.org/ Want to sponsor a video? Learn more here: https://soydev.link/sponsor-me Check out my Twitch, Twitter, Discord more at https://t3.gg S/O @Ph4seon3 for the awesome edit 🙏 #ai #coding #programming",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 55,
+      "tags": [
+        "new-model"
+      ],
+      "why_it_matters": "Theo's hands-on first impressions of GPT-6.3 Astra, which he calls a big jump for coding. It's opinion-heavy but a quick read on whether the model suits our coding workflows.",
+      "scoring_status": "scored",
       "attempts": 2,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-14T23:00:04.767Z",
+      "scorer_model": "claude-opus-5-5"
     }
   ]
 }
