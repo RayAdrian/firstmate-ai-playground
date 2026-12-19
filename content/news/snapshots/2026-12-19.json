@@ -1,7 +1,7 @@
 {
   "version": 1,
   "digest_date": "2026-12-19",
-  "exported_at": "2026-12-18T23:22:14.339Z",
+  "exported_at": "2026-12-19T23:11:26.505Z",
   "runs": [
     {
       "id": "a8c8fe8c-8cfd-4e68-92a2-b01bc4a7f4f2",
@@ -54,13 +54,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. What's new totals_by_copilot_app.last_known_app_version: The most recent Copilot app version seen for the user that day, with app_version and a sampled_at UTC timestamp. Why this matters Use it to track app rollouts, find users on older versions, and check versions when troubleshooting. Important notes Scope: Enterprise and organization per-user 1-day reports, as well as the daily records in 28-day per-user reports. Aggregate reports don't include it. Missing versions: The field is null or omitted when no app version was seen for the user that day. There is no backfill. Access: Available to enterprise owners, enterprise billing managers, organization owners and users with a custom organization or enterprise role that grants View Copilot Metrics. The Copilot usage metrics policy must be enabled. Visit the Copilot usage metrics API documentation to get started. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 20,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Copilot metrics API adds per-user app versions. This is minor admin tooling that matters only for enterprise clients managing Copilot rollouts.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "1eee9d3e-24a2-4309-a833-874d9f9af8ef",
@@ -74,13 +76,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. What you'll see Before the fix, each VS Code agent edit was counted twice: once under the agent_edit feature and again under chat_panel_agent_mode. Some edits were also counted as prompts. Starting with reports for December 11, 2026, each edit counts once, under agent_edit. For VS Code, you'll see these changes: Under chat_panel_agent_mode in feature breakdowns, such as totals_by_feature: loc_added_sum and loc_deleted_sum will go down, because the duplicate lines are gone. user_initiated_interaction_count will go down, because edits no longer count as prompts. Under agent_edit in feature breakdowns, loc_added_sum and loc_deleted_sum will stay about the same. The overall totals for loc_added_sum, loc_deleted_sum, and user_initiated_interaction_count will go down. Why it happened In mid-September 2026, Visual Studio Code moved agent mode to the Copilot SDK. After that, VS Code reported each agent edit through both the SDK and its existing edit telemetry, and usage metrics counted both. We now count VS Code agent edits from the SDK only, the same way we count JetBrains IDEs and Visual Studio. Important notes The scope includes enterprise, organization, and user reports, for both 1-day and 28-day reports. Earlier days aren't corrected. Reports from around mid-September 2026 through December 10, 2026 still include the double count. Until those days age out, 28-day reports and weekly and monthly totals will mix earlier and corrected counts. Billing isn't affected. This only changed how usage metrics are counted. Enterprise owners, enterprise billing managers, organization owners, and anyone with a custom role that grants the View Enterprise Copilot Metrics or View Organization Copilot Metrics permission can access these reports. The Copilot usage metrics policy must be enabled. For field d",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 25,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Copilot usage metrics fix removes double-counted VS Code agent edits. This is relevant only to clients tracking Copilot adoption metrics.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "12041652-79ee-4c6b-a8d8-cb056cf8757b",
@@ -185,13 +189,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. Previously, the Copilot in the cloud policy governed access on GitHub.com and in GitHub Mobile together. The mobile setting now sits under that broader policy, so you can turn off Copilot in the mobile app while keeping it available on GitHub.com. As a sub-policy of Copilot in the cloud, this setting inherits the value of its parent until toggled off. If you manage Copilot Business or Copilot Enterprise, review the mobile setting in your enterprise's AI controls. Follow the steps to find the Copilot in the cloud policy. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 30,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Small admin change for Copilot Business and Enterprise: mobile access can now be switched off separately. Only matters to engineers who help clients run GitHub Copilot policies.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "4afb9ff2-e27d-49e5-9e3c-04d51791784c",
@@ -272,13 +278,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "Release 0.180.0-alpha.4",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 55,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Codex CLI alpha release; our engineers use Codex CLI daily, but this is a pre-release with no published notes, so it is worth watching rather than acting on.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "ce10d337-13eb-4afb-acf3-36ce80c8962f",
@@ -292,13 +300,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "Release 0.180.0-alpha.5",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 32,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Earlier Codex CLI alpha build with no release notes. Prerelease only; wait for the stable release notes.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "0f63e170-0d9d-4670-8b01-fb952a0d9247",
@@ -312,13 +322,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "Release 0.180.0-alpha.6",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 35,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Codex CLI alpha build with no release notes. Worth watching because we use Codex daily, but it's prerelease and has no listed changes.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "3f31b70c-d472-4839-bfdf-fb271bd71222",
@@ -398,13 +410,13 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 449 # Comments: 168",
-      "score": null,
+      "score": 62,
       "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "why_it_matters": "Hamel Husain on the limits of AI benchmarks, with strong HN engagement. Useful for choosing models and running evals for client AI features instead of trusting leaderboard claims.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "190c1a9f-55b2-4d7c-83cd-596375a5541b",
@@ -418,13 +430,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "In November, we covered Levent Alpöge’s claimed proof of the Riemann Hypothesis with Claude and Lean, and the growing queue of AI-generated proofs for mathematicians to check. Today, Anthropic announced Claude Conjectures, its attempt to do something similar for biology. 2.3 million leads → 270 conjectures The technical paper describes an 11-week research campaign across public genomic and protein data. Here is the actual selection funnel: 2.3 million estimated unique research leads generated by Claude agents. 331,000 flagged as promising and investigated by other agents. 60,000 posted to a forum for human review; scientists engaged with about 2,000. 690 highly ranked leads reviewed by 17 scientists. 270 manually curated for the study, about 0.012% of the original leads. Agents checked the literature, sought supporting data and narrowed claims to the evidence. Claude and the scientists ranked leads on impact, likelihood of being true, novelty and quality. Anthropic reports experimental evidence for four selected early examples. We still do not know the catalog’s overall experimental success rate. Methods44 conjectures about genetic codes alone The genetic codes section includes new amino acids, unusual DNA modifications, codons that change meaning, and possible exceptions to the familiar three-letter units that encode proteins. A pair of marine protists may encode 85% of their mitochondrial prolines using four-base codons. One of the most consequential is a possible 23rd genetically encoded amino acid in soil bacteria. The genomic and public protein data suggest a candidate beyond the 22 known amino acids. The entry also publishes limitations: several blind tests fell short of their thresholds, and a modification after the protein was made could account for the observation. It remains an open conjecture. Each catalog entry includes the potential significance, supporting evidence, limitations and references. One Model 7 agent beats 100 Opus 5.5 agentsFigure S7b, high",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 35,
+      "tags": [
+        "business"
+      ],
+      "why_it_matters": "Anthropic's large-scale agent research campaign shows multi-agent funnels at scale, but it is a biology research program with little direct impact on software delivery.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "e06def03-f0cc-483c-9634-a75b36bb8c87",
@@ -483,13 +497,13 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "meet.hn creator here.With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again.When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\".This was important to me then and it's even more important now imho.With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that.I seriously think the world is missing out just because HN doesn't have /meet.For example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: https://news.ycombinator.com/item?id=41544105I'm not aware of every meetup but I'm sure there are plenty more examples. Comments URL: https://news.ycombinator.com/item?id=50950472 Points: 302 # Comments: 132",
-      "score": null,
+      "score": 5,
       "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "why_it_matters": "Community discussion about a networking page on Hacker News. It has nothing to do with software delivery or our stack.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "c9f834f8-1d82-403b-874b-a529f86a6a63",
@@ -503,13 +517,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 38,
+      "tags": [
+        "business"
+      ],
+      "why_it_matters": "OpenAI models wrote an optimized kernel for Etched chips in 28 hours, which shows agentic coding ability but has little near-term impact on our stack.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "3529916a-aa34-44fa-b0e9-99b6974f0817",
@@ -523,13 +539,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 48,
+      "tags": [
+        "framework"
+      ],
+      "why_it_matters": "OpenAI engineering post on generative UI: a response format, a server-side compiler and client renderers. Relevant to building LLM-driven interfaces in client React apps.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "bce1685c-567f-495f-875f-11b8351c165f",
@@ -543,13 +561,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 45,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "OpenAI research on how well humans can spot the decisions Codex makes on its own. It relates to our verification-over-vibes practice of reviewing agent work, but it is research rather than a practical guide.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "b57884ad-d412-4225-897b-fecfe18e53ef",
@@ -563,13 +583,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 80,
+      "tags": [
+        "new-model"
+      ],
+      "why_it_matters": "New OpenAI realtime model with full-duplex video, available in the API. It opens up live multimodal agent features for client AI products.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "81a8ae59-dbd1-4ebf-91cb-d62fc2a492f6",
@@ -583,13 +605,13 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "score": null,
+      "score": 12,
       "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "why_it_matters": "ChatGPT marketing plugin announcement aimed at marketers, with no engineering relevance.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "2c630ba8-2bde-441e-a021-0fbe21b647d9",
@@ -623,13 +645,13 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained. — Gilad Edelman, The Literary Industry Is Destroying Its Own Credibility Tags: ai-ethics, ai, llms, writing, ai-misuse, generative-ai",
-      "score": null,
+      "score": 8,
       "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "why_it_matters": "Opinion quote about AI-generated literary submissions, with no relevance to software delivery.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "e490410e-4408-41fb-b288-98a2f3d3d74c",
@@ -643,13 +665,13 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu, with the perfect illustration of working with coding agents Tags: coding-agents, llms, ai, generative-ai",
-      "score": null,
+      "score": 25,
       "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "why_it_matters": "Short quote on AI tools generating broad features that designers must cut back. An interesting framing for MVP scoping, but opinion with little technical substance.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "5bb2201e-8673-4e68-9b00-fbff56c179d7",
@@ -663,13 +685,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai, llm",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 40,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Plugin for Simon Willison's llm command-line tool that uses an existing Codex or ChatGPT login, so model calls are billed to that subscription. Handy for engineers who prototype from the terminal, though it's still an alpha.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "f55e5c53-9916-4350-9adb-74953c8d648f",
@@ -750,13 +774,16 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 72,
+      "tags": [
+        "new-model",
+        "framework"
+      ],
+      "why_it_matters": "A new Gemini model is now available through Vercel AI Gateway, which fits our stack, and engineers should evaluate it for coding and product features.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "cd2bc62d-2de5-4316-8ad5-4f82836e933a",
@@ -837,13 +864,16 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 40,
+      "tags": [
+        "framework",
+        "business"
+      ],
+      "why_it_matters": "Vercel Observability Plus billing change lowers counted CDN requests, which could reduce costs for Vercel-hosted client projects.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "9c8da21b-6882-4ee7-86b4-2294bf992d49",
@@ -879,13 +909,15 @@
       "first_seen_at": "2026-12-18T23:00:34.860Z",
       "digest_date": "2026-12-19",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 30,
+      "tags": [
+        "new-model"
+      ],
+      "why_it_matters": "Seedance 2.6 video model is now on Vercel AI Gateway, a niche option for AI product clients that need video generation.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-19T23:02:24.403Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "d281858b-424c-4f58-a415-e8c2f3513e3a",
