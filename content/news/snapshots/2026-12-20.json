@@ -1,7 +1,7 @@
 {
   "version": 1,
   "digest_date": "2026-12-20",
-  "exported_at": "2026-12-19T23:11:26.505Z",
+  "exported_at": "2026-12-20T23:01:01.208Z",
   "runs": [
     {
       "id": "6140446a-6bce-4223-89e9-705e7a618277",
@@ -31,13 +31,15 @@
       "first_seen_at": "2026-12-19T23:02:24.403Z",
       "digest_date": "2026-12-20",
       "excerpt": "Release 0.180.0-alpha.10",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 45,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Alpha prerelease of Codex CLI, which the team uses daily. The release has no notes, so it's mostly a signal of what's coming rather than something to act on now.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-20T23:00:06.881Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "f6950b38-0243-45b3-bb91-90b964a96325",
@@ -51,13 +53,16 @@
       "first_seen_at": "2026-12-19T23:02:24.403Z",
       "digest_date": "2026-12-20",
       "excerpt": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2, presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate. Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [AINews Dec 2] Dec 16 — Gemini Live Duplex 1 and Live 1. Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [AINews Dec 16] Dec 17 — Inkling Interaction. Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [AINews Dec 17] The live model handles the conversation GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes. OpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause. A few details from the new API docs worth highlighting: Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational ",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 68,
+      "tags": [
+        "new-model",
+        "business"
+      ],
+      "why_it_matters": "Covers new real-time duplex voice and video models from OpenAI (GPT-Live-1.2 via API), Google and Thinking Machines, priced below minimum wage. Relevant to AI product clients building voice or computer-use features.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-20T23:00:06.881Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "af7150a7-948f-4cbe-9f39-6bc38c1ae57b",
@@ -116,13 +121,15 @@
       "first_seen_at": "2026-12-19T23:02:24.403Z",
       "digest_date": "2026-12-20",
       "excerpt": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video. Tags: datasette",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 12,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Early alpha of a small Datasette plugin. It has little bearing on First Mate's stack or how we deliver.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-20T23:00:06.881Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "b8b5899d-b0a4-4f5c-939b-cda32072ecbd",
@@ -136,13 +143,15 @@
       "first_seen_at": "2026-12-19T23:02:24.403Z",
       "digest_date": "2026-12-20",
       "excerpt": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video. Tags: datasette",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 12,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Early alpha of a small Datasette plugin. It has little bearing on First Mate's stack or how we deliver.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-20T23:00:06.881Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "d6722be7-4545-425f-8537-94dff98e0865",
@@ -178,13 +187,15 @@
       "first_seen_at": "2026-12-19T23:02:24.403Z",
       "digest_date": "2026-12-20",
       "excerpt": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide, webassembly, python, projects, json, datasette-lite",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 18,
+      "tags": [
+        "framework"
+      ],
+      "why_it_matters": "A stopgap Pyodide wheel for the ijson library, plus a tip on platform-specific dependencies. Only useful for niche in-browser Python work.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-20T23:00:06.881Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "46745998-4e4d-49d1-8f58-a4cd73626115",
@@ -198,13 +209,13 @@
       "first_seen_at": "2026-12-19T23:02:24.403Z",
       "digest_date": "2026-12-20",
       "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski, Notes From Atop the AI Summit Tags: maciej-ceglowski, coding-agents, generative-ai, ai, llms",
-      "score": null,
+      "score": 20,
       "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "why_it_matters": "An opinion quote about the split between people who code with AI and people who only use it for text. Useful framing for client conversations, but it has no technical substance.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-20T23:00:06.881Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "ba7dd660-6960-419d-a66c-673b6840f38a",
@@ -241,13 +252,16 @@
       "first_seen_at": "2026-12-19T23:02:24.403Z",
       "digest_date": "2026-12-20",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 40,
+      "tags": [
+        "new-model",
+        "tooling"
+      ],
+      "why_it_matters": "A new model is now available on Vercel AI Gateway, which is part of our stack. There are no details on what the model can do, so the impact is unclear.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-20T23:00:06.881Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "c574e444-8342-4333-8a4e-8563a895581f",
@@ -284,13 +298,15 @@
       "first_seen_at": "2026-12-19T23:02:24.403Z",
       "digest_date": "2026-12-20",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 35,
+      "tags": [
+        "business"
+      ],
+      "why_it_matters": "Anthropic policy update on safeguards for AI research. There is no excerpt, but it may affect what Claude will do for research-adjacent client work. Worth a quick skim for any changes to usage limits.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-20T23:00:06.881Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "51208d4e-7391-4daf-b01d-5c083c6554d6",
@@ -304,13 +320,15 @@
       "first_seen_at": "2026-12-19T23:02:24.403Z",
       "digest_date": "2026-12-20",
       "excerpt": "Make your own Home Screen widgets, turn an artifact into a desktop app, and give Claude Code a new look. Here's everything new in Claude since the last roundup. Follow every update as it ships: https://claude.com/changelog",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 62,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Monthly roundup of new Claude features, including Claude Code UI changes and turning artifacts into desktop apps. Engineers use Claude Code daily, so it's worth a skim.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-20T23:00:06.881Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "004cc703-e065-4920-bfaa-abd6a781f303",
@@ -324,13 +342,15 @@
       "first_seen_at": "2026-12-19T23:02:24.403Z",
       "digest_date": "2026-12-20",
       "excerpt": "Swarms are a hot topic right now, but when should you actually be using them? Let's talk about it Thank you Depot for sponsoring! Check them out at: https://soydev.link/depot Want to sponsor a video? Learn more here: https://soydev.link/sponsor-me Check out my Twitch, Twitter, Discord more at https://t3.gg S/O @Ph4seon3 for the awesome edit 🙏 #ai #skills #programming #coding",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 55,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Practical discussion of when agent swarms and parallel agents are worth using. This ties directly to the subagent and parallel-agent workflows First Mate engineers use.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-20T23:00:06.881Z",
+      "scorer_model": "claude-opus-5-5"
     }
   ]
 }
