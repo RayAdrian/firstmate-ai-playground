@@ -1,7 +1,7 @@
 {
   "version": 1,
   "digest_date": "2026-12-22",
-  "exported_at": "2026-12-21T23:03:47.191Z",
+  "exported_at": "2026-12-22T23:04:13.080Z",
   "runs": [
     {
       "id": "9cb8b260-1bcb-486a-abab-8bf099c5159b",
@@ -121,13 +121,16 @@
       "first_seen_at": "2026-12-21T23:00:06.860Z",
       "digest_date": "2026-12-22",
       "excerpt": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it succeeds or fails. Your integration can wait for this event instead of reacting to individual alerts before the upload finishes. If processing succeeds, the payload includes an API URL for the analyses from that upload. The resulting alerts are also available through the API. If processing fails, the payload includes sanitized error messages. If the upload came from GitHub Actions, the payload includes workflow run details so you can match the upload to the run that produced it. The webhook is in public preview on GitHub.com. To get started, set up a webhook and subscribe to code_scanning_analysis. The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 48,
+      "tags": [
+        "tooling",
+        "security"
+      ],
+      "why_it_matters": "GitHub code scanning now sends a webhook when a SARIF upload finishes processing, so integrations no longer need to poll. Useful for gated review and security pipelines built on GitHub Actions.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-22T23:02:31.560Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "7da3800d-0851-4327-9d98-e47ebb8158c6",
@@ -231,13 +234,15 @@
       "first_seen_at": "2026-12-21T23:00:06.860Z",
       "digest_date": "2026-12-22",
       "excerpt": "Release 0.180.0-alpha.15",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 27,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "A Codex CLI 0.180 alpha with no release notes. It has low standalone value beyond tracking where Codex development is heading.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-22T23:02:31.560Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "3448e8f6-328b-427f-a5d0-d49987834bd3",
@@ -251,13 +256,15 @@
       "first_seen_at": "2026-12-21T23:00:06.860Z",
       "digest_date": "2026-12-22",
       "excerpt": "Release 0.180.0-alpha.16",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 28,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "An earlier Codex CLI 0.180 alpha with no release notes. It's only worth a look as a sign that a stable release is coming.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-22T23:02:31.560Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "c4f404ba-b15a-4354-a389-61702009babc",
@@ -271,13 +278,15 @@
       "first_seen_at": "2026-12-21T23:00:06.860Z",
       "digest_date": "2026-12-22",
       "excerpt": "Release 0.180.0-alpha.17",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 30,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Another Codex CLI alpha build with no release notes. It's a Codex CLI release, so we track it, but on its own it is noise until a stable 0.180 ships.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-22T23:02:31.560Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "c7301466-3990-4f20-815e-e01c4e1cba4b",
@@ -401,13 +410,15 @@
       "first_seen_at": "2026-12-21T23:00:06.860Z",
       "digest_date": "2026-12-22",
       "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 40,
+      "tags": [
+        "new-model"
+      ],
+      "why_it_matters": "GPT-Ada is shown helping physicists on hard research problems. It suggests what the model can do, but the item is research PR with no near-term engineering impact.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-22T23:02:31.560Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "762cf4ae-6b66-4fd1-9142-72b0235a642d",
@@ -444,13 +455,16 @@
       "first_seen_at": "2026-12-21T23:00:06.860Z",
       "digest_date": "2026-12-22",
       "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 50,
+      "tags": [
+        "new-model",
+        "tooling"
+      ],
+      "why_it_matters": "OpenAI used GPT-Ada to build two games in two weeks. That is a relevant signal of agent-driven delivery speed for an AI-native studio, though it reads as a showcase rather than a release.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-22T23:02:31.560Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "144f3c0a-ffb4-42ad-a79b-d1dc380f7ca7",
@@ -464,13 +478,16 @@
       "first_seen_at": "2026-12-21T23:00:06.860Z",
       "digest_date": "2026-12-22",
       "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 45,
+      "tags": [
+        "business",
+        "new-model"
+      ],
+      "why_it_matters": "OpenAI is launching an access program for its next frontier capabilities. It could shape which models AI-product clients can get early, but the excerpt has no technical or pricing details yet.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-22T23:02:31.560Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "9733ce4e-1809-4bc1-b5ca-30e27bc7c853",
@@ -506,13 +523,16 @@
       "first_seen_at": "2026-12-21T23:00:06.860Z",
       "digest_date": "2026-12-22",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 45,
+      "tags": [
+        "framework",
+        "security"
+      ],
+      "why_it_matters": "Vercel BotID results now say why a request was flagged. That helps us tune and debug bot protection on client Next.js apps.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-22T23:02:31.560Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "dfc5e492-3f05-4e1d-b5fc-52f1a91e331f",
@@ -549,13 +569,16 @@
       "first_seen_at": "2026-12-21T23:00:06.860Z",
       "digest_date": "2026-12-22",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 48,
+      "tags": [
+        "tooling",
+        "framework"
+      ],
+      "why_it_matters": "The Vercel CLI adds an httpstat command for breaking down request latency. It's a practical debugging tool for Next.js apps we deploy on Vercel.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-22T23:02:31.560Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "ff49a026-acb1-43af-bf8c-3c07e94a509a",
@@ -636,13 +659,16 @@
       "first_seen_at": "2026-12-21T23:00:06.860Z",
       "digest_date": "2026-12-22",
       "excerpt": null,
-      "score": null,
-      "tags": [],
-      "why_it_matters": null,
-      "scoring_status": "pending",
+      "score": 62,
+      "tags": [
+        "framework",
+        "security"
+      ],
+      "why_it_matters": "Vercel CI tasks can now reach AWS, Google Cloud and Azure through OIDC instead of long-lived keys. That is a clear security win for client deployments on our Vercel stack.",
+      "scoring_status": "scored",
       "attempts": 1,
-      "scored_at": null,
-      "scorer_model": null
+      "scored_at": "2026-12-22T23:02:31.560Z",
+      "scorer_model": "claude-opus-5-5"
     },
     {
       "id": "775d1c9c-5a72-4870-8c3d-debd69ebfd69",
