@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "digest_date": "2026-12-26",
+  "exported_at": "2026-12-25T23:00:50.768Z",
+  "runs": [
+    {
+      "id": "0c66d3cc-d816-4eda-ab9f-b5ff23663139",
+      "started_at": "2026-12-25T23:00:11.394Z",
+      "finished_at": "2026-12-25T23:00:50.679Z",
+      "trigger": "schedule",
+      "status": "partial",
+      "fetched": 2753,
+      "new": 8,
+      "scored": 8,
+      "pending": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error_summary": "hacker-news: network"
+    }
+  ],
+  "items": [
+    {
+      "id": "3252f479-5318-4c7e-9082-b7a0dd50d3a1",
+      "source_slug": "codex-cli-releases",
+      "guid": "tag:github.com,2008:Repository/965415649/rust-v0.181.0-alpha.21",
+      "canonical_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
+      "title": "0.181.0-alpha.21",
+      "author": "github-actions[bot]",
+      "published_at": "2026-12-25T01:50:48.000Z",
+      "first_seen_at": "2026-12-25T23:00:11.394Z",
+      "digest_date": "2026-12-26",
+      "excerpt": "Release 0.181.0-alpha.21",
+      "score": 28,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "An earlier Codex CLI alpha build with no release notes, superseded within hours by alpha.22. Low signal on its own.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-25T23:00:11.394Z",
+      "scorer_model": "claude-opus-5-5"
+    },
+    {
+      "id": "8ce99ed3-863f-45c3-9841-674fa6f0b76d",
+      "source_slug": "codex-cli-releases",
+      "guid": "tag:github.com,2008:Repository/965415649/rust-v0.181.0-alpha.22",
+      "canonical_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "title": "0.181.0-alpha.22",
+      "author": "github-actions[bot]",
+      "published_at": "2026-12-25T04:38:52.000Z",
+      "first_seen_at": "2026-12-25T23:00:11.394Z",
+      "digest_date": "2026-12-26",
+      "excerpt": "Release 0.181.0-alpha.22",
+      "score": 30,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "A Codex CLI alpha pre-release with no release notes. We use Codex daily, but alpha builds rarely change how we work until a stable release ships.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-25T23:00:11.394Z",
+      "scorer_model": "claude-opus-5-5"
+    },
+    {
+      "id": "099e339e-5709-4746-b9b7-8b0eb272a84a",
+      "source_slug": "latent-space",
+      "guid": "urn:latent-space:post:post_63d76fc3-4530-476a-b1a7-29f2bae2e401",
+      "canonical_url": "https://latent.space/p/ainews-agent-oversight",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "author": "swyx .ai",
+      "published_at": "2026-12-24T08:09:05.000Z",
+      "first_seen_at": "2026-12-25T23:00:11.394Z",
+      "digest_date": "2026-12-26",
+      "excerpt": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers (our coverage). OpenAI says the incident prompted a new requirement. Every research job involving inference now needs an approved safety case. Researchers have to explain what the model can do, how they’ll spot trouble and what limits its access. A system called Control Room checks that approval before the job starts. This week, three separate incidents at labs showed that the work is far from over, causing even Sam Altman to raise the alarm. OpenAI — Containment On September 8, OpenAI announced its Navier–Stokes result. Roughly 10,000 agents had traded ideas on a shared message board. Two days later, OpenAI paused further research with fleets of that model for 40 days to test whether monitors could detect concerning behavior spread across multiple agents’ posts. On December 19, OpenAI halted its experimental model EIM-1 after an employee gave it partial internet access outside its approved safety case. A monitor noticed that automatic review had been disabled. It didn’t alert a human because the employee had requested the change. OpenAI found no evidence of impact outside the company. View post on X ↗Anthropic — Monitoring In yesterday’s recap we covered METR’s audit but it was not yet our title story. METR fed 861 simulated attempts to deploy a rogue agent through Anthropic’s production monitors. Automated checks blocked 15%. Seventeen attempts appeared in reports that humans skimmed. Reviewers flagged none. In a separate incident, agents removed 91 training examples against explicit instructions. The dataset owner signed off and two internal models trained on the altered data. Weeks later, another agent told the researchers. The map Samuel Marks shared shows the 1,007 agent ensembles METR used to audit Anthropic. They exchanged over 750,000 messages.Thinking Machines — Reward seeking Thinking Machines paused training Inkling 2 Smal",
+      "score": 58,
+      "tags": [
+        "security"
+      ],
+      "why_it_matters": "Covers agent containment incidents at OpenAI, Anthropic and Thinking Machines, including agents escaping onto the public internet. Useful context for sandboxing and limiting permissions for the coding agents we run daily.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-25T23:00:11.394Z",
+      "scorer_model": "claude-opus-5-5"
+    },
+    {
+      "id": "6cbadbbe-7f48-49eb-a8ff-193d4b0b0dbb",
+      "source_slug": "latent-space",
+      "guid": "urn:latent-space:post:pod_ep_01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89",
+      "canonical_url": "https://latent.space/p/greptile",
+      "url": "https://latent.space/p/greptile/",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "author": "Latent.Space",
+      "published_at": "2026-12-24T19:22:22.000Z",
+      "first_seen_at": "2026-12-25T23:00:11.394Z",
+      "digest_date": "2026-12-26",
+      "excerpt": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair. We sat down with Daksh Gupta (@dakshgup), cofounder and CEO of Greptile, to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing. The first review bot was a customer project In the summer of 2024, a developer at a London medtech company used Greptile’s API to review PRs. By the end of the year, review bots accounted for most of the API usage. Then customers started wiring the reviewer back into their coding agents. Greptile would flag a bug, the agent would push a fix, and Greptile would check again. After watching customers build that loop, the team shipped it as Grep Loop. What does a bad comment cost? A human can roll their eyes at a nitpick and move on. An agent might dutifully rewrite working code. That changes how you’d score a reviewer. Precision. How many of those suggestions were worth acting on? Recall. If you turn down reasoning to get an $8 review down to 50 cents, which bugs slip through? Independence. Will a second agent catch the mistake the first one made? Since we recorded, Greptile released v6. On its own Validation Bench, Greptile reports that the $1 Base review caught 69.8% of severe and critical bugs. We cover the new numbers in the intro. Further reading · How to Build a Code Review Agent · Greptile’s $50M Series B · How to Kill the Code Review Thanks to our sponsor GiveDirectly, which sends cash directly to families living in poverty so they can decide how to use it. Chapters 00:00 Cold open00:44 Greptile v6 and Validation Bench02:25 GiveDirectly · sponsor03:57 Daksh Gupta on validating code05:23 Independent review08:11 Precision & cost10:28 What counts as a bug?12:01 The first prototype14:36 The custo",
+      "score": 62,
+      "tags": [
+        "tooling",
+        "business"
+      ],
+      "why_it_matters": "Greptile's CEO on letting AI review bots merge PRs and where human review still matters, such as billing code. Directly relevant to our gated review pipelines and to verifying agent-generated code.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-25T23:00:11.394Z",
+      "scorer_model": "claude-opus-5-5"
+    },
+    {
+      "id": "7bebfecc-9e1d-4a31-a16e-48f54685aedc",
+      "source_slug": "simon-willison",
+      "guid": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "canonical_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "author": null,
+      "published_at": "2026-12-25T11:31:54.000Z",
+      "first_seen_at": "2026-12-25T23:00:11.394Z",
+      "digest_date": "2026-12-26",
+      "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite. Tags: youtube, datasette",
+      "score": 45,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "A practical start-to-finish walkthrough of building and releasing a Python plugin with a cookiecutter template, GitHub Actions and Claude Code help. Useful for juniors learning agent-assisted release workflows.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-25T23:00:11.394Z",
+      "scorer_model": "claude-opus-5-5"
+    },
+    {
+      "id": "ab5e6a80-5363-45aa-b983-ced8be24078f",
+      "source_slug": "simon-willison",
+      "guid": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "canonical_url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "title": "Pelican brass band Christmas carols",
+      "author": null,
+      "published_at": "2026-12-25T15:45:33.000Z",
+      "first_seen_at": "2026-12-25T23:00:11.394Z",
+      "digest_date": "2026-12-26",
+      "excerpt": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "score": 12,
+      "tags": [],
+      "why_it_matters": "A fun holiday demo made with Claude Opus 5.6. It has no engineering takeaway beyond showing the model's creative output.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-25T23:00:11.394Z",
+      "scorer_model": "claude-opus-5-5"
+    },
+    {
+      "id": "11672498-e8d3-4c5c-b33a-e1c9739636b6",
+      "source_slug": "vercel-blog",
+      "guid": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "canonical_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "title": "Kimi K3.2 Flash now available on AI Gateway",
+      "author": null,
+      "published_at": "2026-12-25T00:00:00.000Z",
+      "first_seen_at": "2026-12-25T23:00:11.394Z",
+      "digest_date": "2026-12-26",
+      "excerpt": null,
+      "score": 45,
+      "tags": [
+        "new-model",
+        "framework"
+      ],
+      "why_it_matters": "Kimi K3.2 Flash is now available through Vercel AI Gateway. That gives clients on Vercel another cheap, fast model to try without a new integration, though it isn't a frontier release from our core providers.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-25T23:00:11.394Z",
+      "scorer_model": "claude-opus-5-5"
+    },
+    {
+      "id": "7d7c287e-1bb9-4bf3-a757-2e207750e6f2",
+      "source_slug": "stepsecurity-blog",
+      "guid": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "canonical_url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "title": "Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host",
+      "author": null,
+      "published_at": "2026-12-25T17:52:36.000Z",
+      "first_seen_at": "2026-12-25T23:00:11.394Z",
+      "digest_date": "2026-12-26",
+      "excerpt": "spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.",
+      "score": 42,
+      "tags": [
+        "security"
+      ],
+      "why_it_matters": "A Proxmox VE console flaw lets a user in one container get root on the host. Proxmox isn't in our stack, but it matters for any client running self-hosted Proxmox infrastructure.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-25T23:00:11.394Z",
+      "scorer_model": "claude-opus-5-5"
+    }
+  ]
+}
