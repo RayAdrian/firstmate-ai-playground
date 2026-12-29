@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "digest_date": "2026-12-30",
+  "exported_at": "2026-12-29T23:00:41.183Z",
+  "runs": [
+    {
+      "id": "b530aea1-050b-4a22-a486-ed78aa5ed37b",
+      "started_at": "2026-12-29T23:00:06.147Z",
+      "finished_at": "2026-12-29T23:00:41.063Z",
+      "trigger": "schedule",
+      "status": "partial",
+      "fetched": 2751,
+      "new": 8,
+      "scored": 8,
+      "pending": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error_summary": "hacker-news: network"
+    }
+  ],
+  "items": [
+    {
+      "id": "1f79b356-ce84-469a-946c-c94764f7c0d8",
+      "source_slug": "github-security",
+      "guid": "https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "canonical_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "author": "Pamela Fox",
+      "published_at": "2026-12-29T16:00:00.000Z",
+      "first_seen_at": "2026-12-29T23:00:06.147Z",
+      "digest_date": "2026-12-30",
+      "excerpt": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgements. A key vulnerability that they found with this great new Mythos model was something that I was responsible for. That is just crazy. — Niels Provos He hadn’t thought about that code in decades, and it’s easy to assume that old code is safe. The bug sat undiscovered for 27 years, but that didn't make it harmless. “If anybody knows about it, they can bring any of these machines down with just a packet,” he told me. Niels has spent his career in the arms race between the people breaking in and the people defending. He co-created bcrypt, helped build Google Safe Browsing, and later led security at Stripe. He also produces cybersecurity EDM and forges swords. I sat down with Niels in his home to talk about all of it. Watch my full interview with Niels Provos above. 👆 Writing crypto code from across the border Niels didn’t start out in computer science. “I thought physics was cool,” he said. Physics alone seemed a little boring, so he added mathematics, and he ended up volunteering as the sysadmin for the physics network. Computer science won out because of how quickly you could see results. “Very low bar to entry, very, very quick and easy gratification,” he said. He chose the University of Michigan for his PhD for an unusual reason: it was close to Canada. At the time, the United States restricted the export of cryptography software, but code written in Canada could be shared with the whole world. We literally drove over the border. We sneaked into the labs of the University of Windsor, disconnected their lab computers to hook in our laptops, and then ended up coding in Canad",
+      "score": 50,
+      "tags": [
+        "security"
+      ],
+      "why_it_matters": "Interview on security thinking and AI agents, prompted by an AI model finding a decades-old OpenBSD flaw. Good context on AI-driven vulnerability discovery, but not an actionable advisory for our stack.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-29T23:00:06.147Z",
+      "scorer_model": "claude-opus-5-6"
+    },
+    {
+      "id": "ec9862d8-eea5-4d2f-a19b-e46c6c9932a3",
+      "source_slug": "latent-space",
+      "guid": "urn:latent-space:post:post_2eef7528-527b-4c65-893f-50a51194ec7c",
+      "canonical_url": "https://latent.space/p/ai-media-2026",
+      "url": "https://latent.space/p/ai-media-2026/",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "author": "Meg Tanaka",
+      "published_at": "2026-12-28T15:00:00.000Z",
+      "first_seen_at": "2026-12-29T23:00:06.147Z",
+      "digest_date": "2026-12-30",
+      "excerpt": "One of the viral music hits of 2026 was an AI-generated song. By the third quarter, 18 of the 20 most-watched titles on paid microdrama apps were AI-generated. And Netflix spent a reported $587 million acquiring an AI filmmaking startup. Generative media is starting to become an entertainment business in its own right. With tools like Suno, Seedance, Nano Banana, and Kling, we're beginning to see which creative formats lend themselves well to AI production. Short-form, serialized, and remix-driven entertainment have emerged as potentially popular applications, where rapid iteration and flexible workflows allow creators to experiment with formats, and also release content at scale. At the same time, advances in image and video models are finding applications well beyond entertainment, as companies with roots in computer vision and generative media expand into interactive world simulation, spatial intelligence, and robotics.Sponsored by Union.aiOwn your AI stack in 2027.Build your AI factory and control your agents, models and data.Try Union.ai free for 30 days through Google Cloud or AWS Marketplace.AI-generated entertainment found its audience One of the biggest AI-generated hits of 2026 was “GG EZ,” a song by Japanese creator M.Sasuke that became a viral K-pop dance challenge. BTS's Jung Kook alone generated over 91 million views across his social media accounts. The song finished sixth on Billboard Japan's year-end Heatseekers chart, and a subsequent human-performed remake became a meme in its own right. AI music made several other commercial breakthroughs this year. In April, IngaRose's “Celebrate Me” topped iTunes charts in five countries, while Fenix Flexin's “RUBBERZ” brought AI-assisted music onto the Billboard Hot 100. Suno expanded into video generation with Visuals, using MiniMax's models to generate music videos conditioned on lyrics and song structure. Image via Suno Meanwhile, music platforms increasingly had to contend with the sheer volume of AI-gener",
+      "score": 18,
+      "tags": [
+        "business"
+      ],
+      "why_it_matters": "Overview of AI-generated music, microdramas and film funding. It is consumer entertainment market news with little impact on software delivery or our stack.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-29T23:00:06.147Z",
+      "scorer_model": "claude-opus-5-6"
+    },
+    {
+      "id": "e8ec1e5d-410a-4faf-9118-677a4c52e028",
+      "source_slug": "latent-space",
+      "guid": "urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
+      "canonical_url": "https://latent.space/p/ainews-declaude",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "author": "swyx .ai",
+      "published_at": "2026-12-29T06:27:20.000Z",
+      "first_seen_at": "2026-12-29T23:00:06.147Z",
+      "digest_date": "2026-12-30",
+      "excerpt": "This is a weird headline to write with $ANT closing at $154 ($2.06T mkt cap, +50% from the Nov IPO) and with Opus/Sonnet 5.6 being generally the undisputed SOTA LLMs (though Astra and Neon are still notably “good enough” frontier competitors)… but the #deClaude movement is loud enough to feature as a title story. This is a difficult editorial decision because we try to filter out the noise for subscribers, and social media is notoriously fickle and often irrelevant for those with attention spans over 15 minutes. But the last time social media flipped from notably negative to notably positive on Anthropic in end 2025, it presaged an epic run from $180B to $1.5T valuation in one year, so one must necessarily take it somewhat seriously when the vibe shift goes the other way. The #deClaude movement started well before this weekend. We filtered out, for example, the outrage over their decision to block LLM pretraining for everyone else but themselves, which caused many to write about the concerns about pulling up the ladder. Even though we are big fans of open research, open weights, and open science, we also curate for practical industry needs. Recent events have tipped over our threshold to put you on alert. What happened over the weekend? On Saturday, @WildVariable01 reported that an encrypted module in Claude Desktop called Umber Finch made 153 system queries and produced a 136-field report in an offline Windows test. This was acknowledged by Anthropic MTS Addy Osmani (see related popular reactions from Alexey Fateev and Geiger Capital) and officially by Anthropic’s disclosure that it was a small test ran on December 15–27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. A personal account on a work laptop could qualify. Team, Enterprise, API accounts and Claude Code in the terminal were excluded. The check collected device identifiers, antivirus status and whether you used a VPN or proxy. Anthropic says it didn’t read chats, documents or ",
+      "score": 55,
+      "tags": [
+        "business"
+      ],
+      "why_it_matters": "Developer sentiment is turning against Anthropic, a core vendor for our daily Claude Code work. Useful for tool-choice and client conversations, though it is largely social media commentary rather than a product change.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-29T23:00:06.147Z",
+      "scorer_model": "claude-opus-5-6"
+    },
+    {
+      "id": "ff994630-a9f4-4923-92e9-45e139bf55c6",
+      "source_slug": "latent-space",
+      "guid": "urn:latent-space:post:pod_ep_01a2c1c0-c9e7-7c18-9c91-2cc637efba91",
+      "canonical_url": "https://latent.space/p/dailygram",
+      "url": "https://latent.space/p/dailygram/",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "author": "Latent.Space",
+      "published_at": "2026-12-29T21:57:06.000Z",
+      "first_seen_at": "2026-12-29T23:00:06.147Z",
+      "digest_date": "2026-12-30",
+      "excerpt": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile. Some of the most accurate models miss it. And the caller still has to wait for the first word of audio. Three moments to listen for 31:48 Which model would you pick if you sorted the leaderboard by time to first answer? 46:00 A coding agent can pause to compact its context. What happens if you stop a phone call mid-sentence? 1:07:24 An ambulance passes. The transcript looks fine. Did the caller hear the answer? Kwindla’s benchmark · His AI Engineer talk · Daily’s announcement In the intro, watch Skydive play 2048 and revisit our DevDay conversation with Ari Weinstein. Our sponsor · GiveDirectly sends cash directly to people living in poverty. Chapters 00:00 Skydive plays 204802:30 Ari Weinstein at DevDay03:45 Kwindla’s demos05:42 GiveDirectly06:32 Why people bet against video calls07:27 Daily joins Deepgram11:06 What a global network buys you14:44 Customer support finds a use for voice19:44 How long can a caller wait?22:15 Building a conversation in Pipecat25:54 Why GPT-4.1 stuck around27:43 Speech-to-speech versus a pipeline31:48 The AI Engineer concierge benchmark37:12 What disappears from a transcript?40:50 Two founders from the same YC batch43:47 What the early web got right46:00 Why voice agents can’t stop to compact47:04 Kwindla’s five software primitives50:55 When a simulated caller gets it wrong55:13 The Newton, the PalmPilot and the iPhone57:49 How to train for interruptions1:06:23 Getting the first sentence out1:07:24 An ambulance goes by mid-call1:11:20 Inside Apriel Voice1:13:12 An independent Pipecat Foundation",
+      "score": 56,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Practical voice-agent benchmarking with a concrete latency target (first token within 1.5s at p95) and model trade-offs, useful when building or advising on voice AI features for clients.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-29T23:00:06.147Z",
+      "scorer_model": "claude-opus-5-6"
+    },
+    {
+      "id": "ea28416c-b354-4157-8b02-6b1f188a6362",
+      "source_slug": "simon-willison",
+      "guid": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "canonical_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "title": "Datasette video advent calendar retrospective",
+      "author": null,
+      "published_at": "2026-12-29T20:24:35.000Z",
+      "first_seen_at": "2026-12-29T23:00:06.147Z",
+      "digest_date": "2026-12-30",
+      "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette's documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you've built and video demos are an excellent platform that we had mostly ignored. The second was more personal: I still drag my heels at the thought of releasing a video, and I'd like to be a lot more proactive in producing this kind of content. Forcing myself to make one per day felt like a great way to get some reps in, build up my skills, and reduce the overall friction for producing videos in the future. That's absolutely worked. I have a great flow now for putting together a usable edited video, taking as little as half an hour for five minutes of content. I expect to be producing a whole lot more screencast style video content as a result. Big feature launches In December 2024 OpenAI ran a promotion they called the 12 days of OpenAI. It was a mixed bag: they combined major launches (o1, Sora, o3 preview, ChatGPT Pro) with relatively minor updates (ChatGPT Search, Santa mode, ChatGPT in Apple Intelligence). As a result, those big feature launches got a little drowned out. I made the exact same mistake with my 2026 advent calendar! I launched ten major new features as advent calendar videos: datasette-llama-serve",
+      "score": 30,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Mostly a retrospective on a Datasette video series. The section on using coding agents to edit video is a minor workflow idea with limited bearing on client delivery.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-29T23:00:06.147Z",
+      "scorer_model": "claude-opus-5-6"
+    },
+    {
+      "id": "ddede5a5-831c-4364-bdc7-52cb597ee4b4",
+      "source_slug": "yt-latent-space",
+      "guid": "yt:video:Qsw8ZwEOick",
+      "canonical_url": "https://www.youtube.com/watch?v=Qsw8ZwEOick",
+      "url": "https://www.youtube.com/watch?v=Qsw8ZwEOick",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "author": "Latent Space",
+      "published_at": "2026-12-29T21:56:58.000Z",
+      "first_seen_at": "2026-12-29T23:00:06.147Z",
+      "digest_date": "2026-12-30",
+      "excerpt": "A voice agent says goodbye. You say goodbye. Who hangs up? That tiny decision tells you a lot about how hard it is to build software you can talk to. Kwindla Hultman Kramer (@kwindla), Daily cofounder, Pipecat creator and Head of Open Source at Deepgram, joins swyx to explain how he tests a whole phone call, what happens when you interrupt an agent, and why he built a multiplayer game to explore what comes after apps. In the intro, we look at OpenAI’s Skydive playing 2048 and revisit our conversation with Ari Weinstein at DevDay. Then we get into Deepgram’s acquisition of Daily and what an independent Pipecat Foundation means for developers. Sponsor • GiveDirectly https://www.givedirectly.org/latent Watch and read OpenAI’s 2048 demo https://youtu.be/suIHOhNhgao?t=178 Ari Weinstein at DevDay https://latent.space/p/devday-2026/ Kwindla’s AI Engineer talk https://youtu.be/LZuWZRze3MU Daily’s announcement https://www.daily.co/blog/deepgram-is-acquiring-daily-and-establishing-an-independent-pipecat-foundation/ PhoneLLM https://www.daily.co/blog/announcing-pipecat-phonellm-alpha-1/ Pipecat https://docs.pipecat.ai/ Kwindla https://x.com/kwindla Chapters 00:00 Skydive plays 2048 02:30 Ari Weinstein at DevDay 03:45 Kwindla’s demos 05:42 GiveDirectly 06:32 Kwindla Hultman Kramer joins us 07:57 Daily’s first calls 11:11 How WebRTC took hold 12:19 Talking to a computer 15:52 Voice or a keyboard? 19:19 Three tests for voice 20:45 How Pipecat started 25:41 Which model answers first? 28:32 Testing the whole call 33:35 One model or many? 36:57 Sharing context 40:37 Why Deepgram? 43:45 Rethinking software 46:59 Five building blocks 50:55 Simulating the caller 52:36 Who owns the interface? 57:11 Interruptions and memory 1:01:32 Time to first audio 1:03:33 Scheduling inference 1:07:13 What did the caller mean? 1:09:30 Audio in, text out 1:12:58 The Pipecat Foundation 1:14:40 Small audio models",
+      "score": 52,
+      "tags": [
+        "tooling",
+        "business"
+      ],
+      "why_it_matters": "Pipecat's creator covers testing whole voice calls and handling interruptions, plus Deepgram's acquisition of Daily, which affects vendor choice for client voice products.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-29T23:00:06.147Z",
+      "scorer_model": "claude-opus-5-6"
+    },
+    {
+      "id": "a77254ba-6831-45a4-b3fe-8fad05f2a492",
+      "source_slug": "yt-theo",
+      "guid": "yt:video:iG5mGnMM0zc",
+      "canonical_url": "https://www.youtube.com/watch?v=iG5mGnMM0zc",
+      "url": "https://www.youtube.com/watch?v=iG5mGnMM0zc",
+      "title": "Please stop using SSH",
+      "author": "Theo - t3․gg",
+      "published_at": "2026-12-29T00:20:40.000Z",
+      "first_seen_at": "2026-12-29T23:00:06.147Z",
+      "digest_date": "2026-12-30",
+      "excerpt": "SSH has been the standard for years but now that Agents do the majority of coding, does it even have a place anymore? Thank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith Want to sponsor a video? Learn more here: https://soydev.link/sponsor-me Check out my Twitch, Twitter, Discord more at https://t3.gg S/O @Ph4seon3 for the awesome edit 🙏 #ai #programming #coding",
+      "score": 42,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Opinion video questioning whether SSH still fits agent-driven development. Relevant to how we run remote and parallel agents, but it is sponsored and the excerpt gives no technical specifics.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-29T23:00:06.147Z",
+      "scorer_model": "claude-opus-5-6"
+    },
+    {
+      "id": "f3c7ebe8-fae4-408a-92ca-0489e6502453",
+      "source_slug": "yt-theo",
+      "guid": "yt:video:y5oHwVreTn8",
+      "canonical_url": "https://www.youtube.com/watch?v=y5oHwVreTn8",
+      "url": "https://www.youtube.com/watch?v=y5oHwVreTn8",
+      "title": "My Agents gave up. I didn't.",
+      "author": "Theo - t3․gg",
+      "published_at": "2026-12-29T21:42:57.000Z",
+      "first_seen_at": "2026-12-29T23:00:06.147Z",
+      "digest_date": "2026-12-30",
+      "excerpt": "I wanted to make T3 Code 80% faster but all my agents only got to 30% even with compromises, so I had to take it into my own hands and that included even reading actual code. Thank you to Coderabbit for Sponsoring! Check them out at https://soydev.link/coderabbit Want to sponsor a video? Learn more here: https://soydev.link/sponsor-me Check out my Twitch, Twitter, Discord more at https://t3.gg S/O @Ph4seon3 for the awesome edit 🙏 #ai #programming #coding",
+      "score": 50,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "Case study of coding agents stalling at a 30% speedup on T3 Code until a human read the code. A useful lesson on agent limits and verification, though it is a sponsored video with little detail in the excerpt.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-29T23:00:06.147Z",
+      "scorer_model": "claude-opus-5-6"
+    }
+  ]
+}
