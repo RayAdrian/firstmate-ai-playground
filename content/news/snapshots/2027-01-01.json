@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "digest_date": "2027-01-01",
+  "exported_at": "2026-12-31T23:12:34.441Z",
+  "runs": [
+    {
+      "id": "61497ccb-1390-4d81-9757-c5fe868e919d",
+      "started_at": "2026-12-31T23:07:02.242Z",
+      "finished_at": "2026-12-31T23:12:34.249Z",
+      "trigger": "schedule",
+      "status": "partial",
+      "fetched": 2735,
+      "new": 6,
+      "scored": 6,
+      "pending": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error_summary": "latent-space: timeout"
+    }
+  ],
+  "items": [
+    {
+      "id": "c5d9e0c2-2e79-4ba9-8387-78b5caeed4fb",
+      "source_slug": "hacker-news",
+      "guid": "https://news.ycombinator.com/item?id=51134890",
+      "canonical_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Claude Sift Beacon Evidence",
+      "author": "saaaaaam",
+      "published_at": "2026-12-31T16:22:24.000Z",
+      "first_seen_at": "2026-12-31T23:07:02.242Z",
+      "digest_date": "2027-01-01",
+      "excerpt": "https://x.com/DavidRBellamy/status/2138458339247833340Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain:https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 532 # Comments: 517",
+      "score": 80,
+      "tags": [
+        "security",
+        "tooling"
+      ],
+      "why_it_matters": "Alleges Claude Desktop sent plaintext chat titles to a third-party tracker via a cloaked subdomain. Engineers using Claude on client work should review the evidence and their data exposure.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-31T23:07:02.242Z",
+      "scorer_model": "claude-opus-5-6"
+    },
+    {
+      "id": "55b9a46b-6fb8-4be8-ab29-40286d0d4ae9",
+      "source_slug": "hacker-news",
+      "guid": "https://news.ycombinator.com/item?id=51133672",
+      "canonical_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "author": "ff00rr",
+      "published_at": "2026-12-31T15:01:25.000Z",
+      "first_seen_at": "2026-12-31T23:07:02.242Z",
+      "digest_date": "2027-01-01",
+      "excerpt": "https://github.com/openai/codex/issues/71902https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1235 # Comments: 436",
+      "score": 90,
+      "tags": [
+        "security",
+        "tooling"
+      ],
+      "why_it_matters": "Reports that ChatGPT Desktop uploads local code even with training and analytics off, with a linked Codex issue. This directly affects client code confidentiality, so teams should check their setup.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-31T23:07:02.242Z",
+      "scorer_model": "claude-opus-5-6"
+    },
+    {
+      "id": "de1508d5-302c-4c56-b5d9-7adf3e01801b",
+      "source_slug": "hacker-news",
+      "guid": "https://news.ycombinator.com/item?id=51136885",
+      "canonical_url": "https://river.ai/river-1-base",
+      "url": "https://river.ai/river-1-base",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "author": "jasondavies",
+      "published_at": "2026-12-31T18:35:42.000Z",
+      "first_seen_at": "2026-12-31T23:07:02.242Z",
+      "digest_date": "2027-01-01",
+      "excerpt": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 394 # Comments: 84",
+      "score": 62,
+      "tags": [
+        "new-model"
+      ],
+      "why_it_matters": "A very large open-weight base model with strong Hacker News interest. Worth knowing for client model-selection advice, though its 2.66T size and base-only form limit near-term use on our projects.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-31T23:07:02.242Z",
+      "scorer_model": "claude-opus-5-6"
+    },
+    {
+      "id": "8520fe6c-93b9-4b68-9fae-901a92869430",
+      "source_slug": "supabase-blog",
+      "guid": "https://supabase.com/blog/five-minute-security-checks",
+      "canonical_url": "https://supabase.com/blog/five-minute-security-checks",
+      "url": "https://supabase.com/blog/five-minute-security-checks",
+      "title": "The attacks aren't slowing down. Five-minute security checks to do today",
+      "author": null,
+      "published_at": "2026-12-31T23:07:02.242Z",
+      "first_seen_at": "2026-12-31T23:07:02.242Z",
+      "digest_date": "2027-01-01",
+      "excerpt": "Five-minute security checks to do today",
+      "score": 86,
+      "tags": [
+        "security",
+        "framework"
+      ],
+      "why_it_matters": "Supabase is core to our stack for auth, storage and RLS. Quick security checks from the vendor can be applied to client projects today, amid what it describes as ongoing attacks.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-31T23:07:02.242Z",
+      "scorer_model": "claude-opus-5-6"
+    },
+    {
+      "id": "5097980e-6253-4768-9969-915c80ed9c6e",
+      "source_slug": "vercel-blog",
+      "guid": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "canonical_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+      "author": "Zachary Chen",
+      "published_at": "2026-12-30T23:23:00.000Z",
+      "first_seen_at": "2026-12-31T23:07:02.242Z",
+      "digest_date": "2027-01-01",
+      "excerpt": null,
+      "score": 58,
+      "tags": [
+        "new-model",
+        "tooling"
+      ],
+      "why_it_matters": "Adds Kimi K3.2 Flash to Vercel AI Gateway with audited zero data retention. Gives Vercel-based client apps another model option where data-retention requirements matter.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-31T23:07:02.242Z",
+      "scorer_model": "claude-opus-5-6"
+    },
+    {
+      "id": "abc41126-bfc3-40af-8060-69de1fadd5fc",
+      "source_slug": "yt-theo",
+      "guid": "yt:video:5pQO2pXevQs",
+      "canonical_url": "https://www.youtube.com/watch?v=5pQO2pXevQs",
+      "url": "https://www.youtube.com/watch?v=5pQO2pXevQs",
+      "title": "I made a new thing",
+      "author": "Theo - t3․gg",
+      "published_at": "2026-12-31T15:55:00.000Z",
+      "first_seen_at": "2026-12-31T23:07:02.242Z",
+      "digest_date": "2027-01-01",
+      "excerpt": "I made an OS for Claude and Codex. Please don't install it on a computer you actually use. Thank you to Browserbase for Sponsoring! Check them out at https://soydev.link/browserbase Want to sponsor a video? Learn more here: https://soydev.link/sponsor-me Check out my Twitch, Twitter, Discord more at https://t3.gg S/O @Ph4seon3 for the awesome edit 🙏 #ai #programming #coding",
+      "score": 42,
+      "tags": [
+        "tooling"
+      ],
+      "why_it_matters": "An experimental OS built for running Claude and Codex, tools we use daily. Interesting for agent-environment ideas, but the author warns against installing it on a real machine.",
+      "scoring_status": "scored",
+      "attempts": 0,
+      "scored_at": "2026-12-31T23:07:02.242Z",
+      "scorer_model": "claude-opus-5-6"
+    }
+  ]
+}
